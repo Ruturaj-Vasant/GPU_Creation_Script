@@ -1,0 +1,23 @@
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+terraform.tfstate.d/
+
+# Sensitive tfvars (do not commit secrets)
+*.tfvars
+terraform.tfvars
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Local files
+.DS_Store
+.env
+.env.*
+

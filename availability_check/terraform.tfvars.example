@@ -1,0 +1,6 @@
+project    = "your-project-id"
+machine_type = "e2-medium"
+zone       = "us-central1-a"
+enable_gpu = false
+gpu_type   = "nvidia-tesla-t4"
+gpu_count  = 1
